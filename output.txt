@@ -1,0 +1,90 @@
+
+Processing: in1.txt
+  Problem Size (m+n): 8 + 8 = 16
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in1.txt ./temp_outputs_basic/in1_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in1.txt ./temp_outputs_efficient/in1_eff_out.txt
+  Results: Basic(T=0.21ms, M=9088.00KB), Efficient(T=0.24ms, M=8960.00KB)
+
+Processing: in10.txt
+  Problem Size (m+n): 768 + 768 = 1536
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in10.txt ./temp_outputs_basic/in10_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in10.txt ./temp_outputs_efficient/in10_eff_out.txt
+  Results: Basic(T=171.85ms, M=32416.00KB), Efficient(T=306.25ms, M=8944.00KB)
+
+Processing: in11.txt
+  Problem Size (m+n): 1024 + 1024 = 2048
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in11.txt ./temp_outputs_basic/in11_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in11.txt ./temp_outputs_efficient/in11_eff_out.txt
+  Results: Basic(T=321.12ms, M=50688.00KB), Efficient(T=562.59ms, M=8992.00KB)
+
+Processing: in12.txt
+  Problem Size (m+n): 1280 + 1280 = 2560
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in12.txt ./temp_outputs_basic/in12_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in12.txt ./temp_outputs_efficient/in12_eff_out.txt
+  Results: Basic(T=494.10ms, M=73648.00KB), Efficient(T=846.70ms, M=9040.00KB)
+
+Processing: in13.txt
+  Problem Size (m+n): 1536 + 1536 = 3072
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in13.txt ./temp_outputs_basic/in13_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in13.txt ./temp_outputs_efficient/in13_eff_out.txt
+  Results: Basic(T=680.95ms, M=102464.00KB), Efficient(T=1161.33ms, M=9408.00KB)
+
+Processing: in14.txt
+  Problem Size (m+n): 1792 + 1792 = 3584
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in14.txt ./temp_outputs_basic/in14_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in14.txt ./temp_outputs_efficient/in14_eff_out.txt
+  Results: Basic(T=960.17ms, M=136176.00KB), Efficient(T=1666.25ms, M=9376.00KB)
+
+Processing: in15.txt
+  Problem Size (m+n): 1984 + 1984 = 3968
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in15.txt ./temp_outputs_basic/in15_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in15.txt ./temp_outputs_efficient/in15_eff_out.txt
+  Results: Basic(T=1214.42ms, M=164560.00KB), Efficient(T=2136.71ms, M=9440.00KB)
+
+Processing: in2.txt
+  Problem Size (m+n): 32 + 32 = 64
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in2.txt ./temp_outputs_basic/in2_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in2.txt ./temp_outputs_efficient/in2_eff_out.txt
+  Results: Basic(T=0.50ms, M=8576.00KB), Efficient(T=0.83ms, M=8608.00KB)
+
+Processing: in3.txt
+  Problem Size (m+n): 64 + 64 = 128
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in3.txt ./temp_outputs_basic/in3_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in3.txt ./temp_outputs_efficient/in3_eff_out.txt
+  Results: Basic(T=1.38ms, M=9120.00KB), Efficient(T=2.46ms, M=9104.00KB)
+
+Processing: in4.txt
+  Problem Size (m+n): 128 + 128 = 256
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in4.txt ./temp_outputs_basic/in4_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in4.txt ./temp_outputs_efficient/in4_eff_out.txt
+  Results: Basic(T=4.89ms, M=9616.00KB), Efficient(T=8.49ms, M=9152.00KB)
+
+Processing: in5.txt
+  Problem Size (m+n): 192 + 192 = 384
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in5.txt ./temp_outputs_basic/in5_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in5.txt ./temp_outputs_efficient/in5_eff_out.txt
+  Results: Basic(T=10.70ms, M=10176.00KB), Efficient(T=19.17ms, M=8720.00KB)
+
+Processing: in6.txt
+  Problem Size (m+n): 256 + 256 = 512
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in6.txt ./temp_outputs_basic/in6_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in6.txt ./temp_outputs_efficient/in6_eff_out.txt
+  Results: Basic(T=18.52ms, M=11536.00KB), Efficient(T=34.20ms, M=8976.00KB)
+
+Processing: in7.txt
+  Problem Size (m+n): 384 + 384 = 768
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in7.txt ./temp_outputs_basic/in7_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in7.txt ./temp_outputs_efficient/in7_eff_out.txt
+  Results: Basic(T=43.81ms, M=14560.00KB), Efficient(T=76.34ms, M=8784.00KB)
+
+Processing: in8.txt
+  Problem Size (m+n): 512 + 512 = 1024
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in8.txt ./temp_outputs_basic/in8_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in8.txt ./temp_outputs_efficient/in8_eff_out.txt
+  Results: Basic(T=78.11ms, M=19504.00KB), Efficient(T=135.23ms, M=9184.00KB)
+
+Processing: in9.txt
+  Problem Size (m+n): 640 + 640 = 1280
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./basic_3.py ./datapoints/in9.txt ./temp_outputs_basic/in9_basic_out.txt
+  Running: /Users/bhuvanrj/Desktop/algo_project/venv/bin/python ./efficient_3.py ./datapoints/in9.txt ./temp_outputs_efficient/in9_eff_out.txt
+  Results: Basic(T=124.04ms, M=24960.00KB), Efficient(T=216.49ms, M=8880.00KB)
